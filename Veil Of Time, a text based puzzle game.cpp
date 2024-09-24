@@ -10,6 +10,7 @@ void showInstructions();
 void startGame();
 void grandHall();  // New function for the grand hall
 void interactWithOldMan();
+void askforhelp();
 
 // Function to display the introduction
 void showIntroduction() {
@@ -82,6 +83,9 @@ void grandHall() {
         if (command == "talk to old man" || command == "speak to old man") {
             interactWithOldMan();  // Interaction with the old man
         }
+        else if (command == "ask for help") {
+            askforhelp(); //asking for a hint
+        }
         else if (command == "examine") {
             cout << "You look around the grand hall. The walls are adorned with ancient tapestries, and the floor is lined with polished stone." << endl;
             cout << "In the corner, the old man remains motionless." << endl;
@@ -98,7 +102,7 @@ void grandHall() {
             exit(0);  // Quit the game
         }
         else {
-            cout << "Invalid command. Try 'talk to old man', 'examine', or 'go south' to return to the previous room." << endl;
+            cout << "Invalid command. Try 'talk to old man', 'examine', 'ask for help' for a tip or 'go south' to return to the previous room." << endl;
         }
     }
 }
@@ -109,6 +113,14 @@ void interactWithOldMan() {
     cout << "\"Ah... another traveler. Many have come before you, but none have returned.\"" << endl;
     cout << "\"Be wary of the path ahead, for time itself may deceive you.\"" << endl;
     cout << "The old man closes his eyes once again, falling silent." << endl;
+
+}
+//function to handle asking for help from the old man
+void askforhelp() {
+    cout << "\nthe old man opens his eyes. And speaks qietly" << endl;
+    cout << "\"Ah... a tip is what you need? I shall help\"" << endl;
+    cout << "\"under the carpet of the door, you shall find what you want\"" << endl;
+    cout << "the old man closes his eyes again falling silent once more." << endl;
 }
 
 int main() {

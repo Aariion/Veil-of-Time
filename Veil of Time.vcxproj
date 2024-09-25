@@ -21,8 +21,8 @@
   <PropertyGroup Label="Globals">
     <VCProjectVersion>17.0</VCProjectVersion>
     <Keyword>Win32Proj</Keyword>
-    <ProjectGuid>{3969e299-5509-4cab-b974-1b77431ace2c}</ProjectGuid>
-    <RootNamespace>VeilOfTimeatextbasedpuzzlegame</RootNamespace>
+    <ProjectGuid>{c840688b-8cc4-47b4-952a-f2c6a25952d6}</ProjectGuid>
+    <RootNamespace>VeilofTime</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
@@ -127,7 +127,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="Veil Of Time, a text based puzzle game.cpp" />
+    <ClCompile Include="Veil of Time.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

@@ -15,7 +15,7 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="Veil Of Time, a text based puzzle game.cpp">
+    <ClCompile Include="Veil of Time.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>

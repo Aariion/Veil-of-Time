@@ -2,6 +2,8 @@
 #include <string>
 #include <map>
 //const eternal_pain (not actual variable its true) ~ aaron 25.9.24
+//this is soooo !fun. i !love it
+
 
 using namespace std;
 
@@ -46,8 +48,7 @@ void showInstructions() {
 // Function to handle the player's choices in the game
 void startGame() {
     map<string, int> inventory;  // Player's inventory 
-    inventory["Health Potion"] = 2;  // Initial inventory items
-    inventory["Gold Coin"] = 10;
+    inventory["Gold Coin"] = 10; // Initial inventory items
     inventory["Torch"] = 1;
 
     string command;

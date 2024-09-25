@@ -1,10 +1,10 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\aaron\\source\\repos\\Veil-of-Time\\",
+  "WorkspaceRootPath": "D:\\projects\\Veil-of-Time\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\aaron\\source\\repos\\Veil-of-Time\\Veil Of Time, a text based puzzle game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Veil Of Time, a text based puzzle game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\projects\\Veil-of-Time\\Veil of Time.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Veil of Time.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,19 +14,23 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Veil Of Time, a text based puzzle game.cpp",
-              "DocumentMoniker": "C:\\Users\\aaron\\source\\repos\\Veil-of-Time\\Veil Of Time, a text based puzzle game.cpp",
-              "RelativeDocumentMoniker": "Veil Of Time, a text based puzzle game.cpp",
-              "ToolTip": "C:\\Users\\aaron\\source\\repos\\Veil-of-Time\\Veil Of Time, a text based puzzle game.cpp",
-              "RelativeToolTip": "Veil Of Time, a text based puzzle game.cpp",
-              "ViewState": "AgIAAFEAAAAAAAAAAAAAAFkAAACZAAAAAAAAAA==",
+              "Title": "Veil of Time.cpp",
+              "DocumentMoniker": "D:\\projects\\Veil-of-Time\\Veil of Time.cpp",
+              "RelativeDocumentMoniker": "Veil of Time.cpp",
+              "ToolTip": "D:\\projects\\Veil-of-Time\\Veil of Time.cpp",
+              "RelativeToolTip": "Veil of Time.cpp",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAAAJ4AAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2024-09-24T13:02:01.559Z",
+              "WhenOpened": "2024-09-25T18:28:03.162Z",
               "EditorCaption": ""
             }
           ]

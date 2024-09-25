@@ -1,6 +1,7 @@
 #include <iostream>
 #include <string>
 #include <map>
+//const eternal_pain (not actual variable its true) ~ aaron 25.9.24
 
 using namespace std;
 

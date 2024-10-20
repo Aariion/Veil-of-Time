@@ -158,7 +158,7 @@ void grandHall() {
                 cout << "You don't think it's a good idea to use it here. It's bright enough." << endl;
             }
             else {
-                cout << "use (add item)" << endl;
+                cout << "use (item)" << endl;
             }
         }
         else if (command == "examine") {
